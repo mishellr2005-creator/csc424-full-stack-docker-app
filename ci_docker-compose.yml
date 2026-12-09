@@ -15,6 +15,6 @@ services:
     image: YOUR_DOCKERHUB_USERNAME/backend:YOUR_SHA
     container_name: backend-container-1
   backend-2:
-    image: YOUR-DOCKERHUB_USERNAME/backend:YOUR_SHA
+    image: YOUR_DOCKERHUB_USERNAME/backend:YOUR_SHA
     container_name: backend-container-2
 
